@@ -9,38 +9,22 @@ I'm a passionate software developer who enjoys building scalable web application
 ## 🚀 Tech Stack
 
 ### Languages
-- TypeScript
-- JavaScript
-- C++
-- HTML
-- CSS
+ TypeScript  JavaScript  C++  HTML  CSS
 
 ### Frontend
-- React
-- Redux Toolkit
-- Tailwind CSS
-- Material UI
+  React  Redux Toolkit  Tailwind CSS  Material UI
 
 ### Backend
-- Node.js
-- Express.js
+  Node.js  Express.js
 
 ### Database
-- MongoDB
+  MongoDB
 
 ### Tools
-- Git
-- GitHub
-- Postman
-- VS Code
-- Firebase
-- Supabase
+  Git  GitHub  Postman  VS Code  Firebase  Supabase
 
 ### Other
-- JWT Authentication
-- REST APIs
-- Socket.IO
-- WebRTC
+  JWT Authentication  REST APIs  Socket.IO
 
 ---
 
@@ -71,10 +55,7 @@ A real-time communication platform built with MERN, Socket.IO, and WebRTC.
 
 ## 🌱 Currently Learning
 
-- TypeScript
-- Turborepo
-- System Design
-- Building an Excalidraw Clone
+   Turborepo  postgresql
 
 ---
 
@@ -88,7 +69,8 @@ A real-time communication platform built with MERN, Socket.IO, and WebRTC.
 
 ## 📫 Connect With Me
 
-📧 Email: your-email@example.com
+  Email : 98vansh98@gmail.com
+  Linkedin : https://www.linkedin.com/in/vansh-chauhan-aa9227204/
 
 💼 LinkedIn: https://linkedin.com/in/your-profile
 
