@@ -6,31 +6,9 @@ I'm a passionate software developer who enjoys building scalable web application
 
 ---
 
-## 🚀 Tech Stack
-
-### Languages
- TypeScript  JavaScript  C++  HTML  CSS
-
-### Frontend
-  React  Redux Toolkit  Tailwind CSS  Material UI
-
-### Backend
-  Node.js  Express.js
-
-### Database
-  MongoDB
-
-### Tools
-  Git  GitHub  Postman  VS Code  Firebase  Supabase
-
-### Other
-  JWT Authentication  REST APIs  Socket.IO
-
----
-
 ## 🚀 Featured Projects
 
-### 📹 Video Share
+### 📹 [Video Share](https://video-share-x7kf.vercel.app/)
 A YouTube-inspired video sharing platform built with the MERN stack.
 
 **Features**
@@ -42,7 +20,7 @@ A YouTube-inspired video sharing platform built with the MERN stack.
 
 ---
 
-### 💬 Sync Space
+### 💬 [Sync Space](https://sync-space-eight-red.vercel.app/)
 A real-time communication platform built with MERN, Socket.IO, and WebRTC.
 
 **Features**
@@ -52,6 +30,24 @@ A real-time communication platform built with MERN, Socket.IO, and WebRTC.
 - Responsive Interface
 
 ---
+
+## 🚀 Tech Stack
+
+### Languages : TypeScript,   JavaScript,   C++,   HTML,   CSS
+
+### Frontend : React,   Redux Toolkit,   Tailwind CSS,   Material UI
+
+### Backend : Node.js,   Express.js
+
+### Database : MongoDB , postgresql
+
+### Tools : Git,   GitHub,   Postman,   VS Code,   Firebase,   Supabase
+
+### Other : JWT,  Authentication,   REST APIs,   Socket.IO
+
+---
+
+
 
 ## 🌱 Currently Learning
 
@@ -69,10 +65,7 @@ A real-time communication platform built with MERN, Socket.IO, and WebRTC.
 
 ## 📫 Connect With Me
 
-  Email : 98vansh98@gmail.com
-  Linkedin : https://www.linkedin.com/in/vansh-chauhan-aa9227204/
-
-💼 LinkedIn: https://linkedin.com/in/your-profile
+📧 Email: [98vansh98@gmail.com](98vansh98@gmail.com)
 
 🌐 Portfolio: https://your-portfolio.vercel.app
 
